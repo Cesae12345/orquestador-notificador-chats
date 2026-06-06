@@ -1,0 +1,9 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# Node / Cypress
+node_modules/
+cypress/videos/
+cypress/screenshots/
